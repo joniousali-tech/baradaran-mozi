@@ -1,0 +1,1 @@
+A Persian RTL personal dashboard with online utilities, notes, task management, calculator, password generator, device info, gaming timer, reaction test, and mini-games.
